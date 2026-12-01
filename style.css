@@ -7,6 +7,14 @@ body {
     line-height: 1.6;
 }
 
+.foto-profile {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
+}
+
 header {
     background-color: #2c3e50;
     color: white;
@@ -24,7 +32,7 @@ section {
 }
 
 .kartu {
-    border-left: 4px solid #3498db;
+    border-left: 4px solid #f5fafd;
     padding-left: 15px;
     margin-bottom: 20px;
 }
@@ -35,4 +43,12 @@ footer {
     background-color: #2c3e50;
     color: white;
     margin-top: 40px;
+}
+
+.tombol {
+    display: inline-block;
+    color: white;
+    padding: 1opx 20px;
+    margin: 5px;
+    border-radius: 5px;
 }
