@@ -3,36 +3,204 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Saya</title>
+
+    <title>Manwar | Portofolio</title>
+
+    <!-- Google Fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family-Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <header>
-        <img src="foto.jpg.png" alt="Foto Profile Manwar" class=" foto-profile">
-        <h1>Halo, Saya Manwar</h1>
-        <p>Web Developer | Desainer | Freelancer</p>
-    </header> 
 
-    <section class="tentang">
-        <h2>Tentang Saya</h2>
-        <p>Saya adalah seorang profesional yang berfokus pada pembuatan solusi digital yang menarik dan fungsional.</p>
+</body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+       <a href="#beranda" class="logo">
+        MANWAR<span>.</span>
+       </a>
+
+       <ul class="nav-menu">
+        <li><a="#beranda">Beranda</a></li>
+        <li><a="#tentang">Tentang</a></li>
+        <li><a="#proyek">Proyek</a></li>
+        <li><a="#keahlian">Keahlian</a></li>
+        <li><a="#kontak">Kontak</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle"
+            aria-label="Ganti tema">
+            ☀
+         </button>
+         <button class="menu-toggle" id="menuToggle"
+            aria-label="Buka menu">
+            ☰
+         </button>
+    </nav>
+
+    <!-- HEROSECTION -->
+     <header class="hero" id="beranda">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                ● Halo, SELAMAT DATANG
+            </span>
+            <h1>
+                Manwar <span>Manwar</span>
+            </h1>
+
+            <h2>
+                Web Developer | Designer | Freelancer
+            </h2>
+
+            <p>
+                Menciptakan solusi digital yang menarik, kreatif, dan fungsional untuk masa depan yang lebih baik.
+            </p>
+
+            <div clas="hero-buttons">
+                <a href="#proyek" class="btn-promary">
+                    Lihat Proyek →
+                </a>
+            </div>
+        </div>
+
+        <div class ="hero-image">
+            <div class="image-glow"></div>
+            <img src="foto.jpg.png"
+            alt="Ilustrasi anime profile Manwar">
+        </div>
+     </header>
+
+    <!-- ABOUT SECTION -->
+    <section class="about section" id="tentang">
+        <div class="section-heading">
+            <span>INTRODUTION
+            <h2>Tentang saya</H2>
+        </div>
+
+        <div class="about-card">
+            <h3>Halo, saya Manwar!</h3>
+
+            <p>
+                Saya memiliki ketertarikan dalam dunia teknologi, pengembangan webiste, dan desain digital. Saya senang mempelajari hal baru dan mengembangkan kemampuan untuk menciptakan karya digital.
+            </p>
+        </div>
+    
     </section>
 
-    <section class="proyek">
-        <h2>Karya & Proyek</h2>
-        <div class="kartu">
-            <h3>Proyek 1: Website Toko Online</h3>
-            <p>Membuat tampilan antarmuka e-commerce yang responsif.</p>
+    <!-- SKILLS SECTION -->
+     <section class="skills section" id="keahlian">
+        <div class="section-heading">
+            <span>KEAHLIAN</span>
+            <h2>MY EXPERTISE</h2>
         </div>
-        <div class="kartu">
-            <h3>Proyek 2: Desain Aplikasi Mobile</h3>
-            <p>Merancang UI/UX untuk aplikasi pencatat keuangan.</p>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Struktur Website</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Website Styling</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Web Interaction</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>UI / UX</h3>
+                <p>Interface Design</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects section" id="proyek">
+        <div class="section-heading">
+            <span>MY WORK</span>
+            <h2>Karya & Proyek</h2>
+        </div>
+
+        <div class="projects-grid">
+
+            <article class="project-card">
+                <div class="project-preview">
+                    <span>PROJECT 01</span>
+                </div>
+
+                <div class="project-info">
+                    <h3>Website Portofolio</h3>
+                    <p>Website portofolio pribadi yang menampilkan karya dan proyek saya.</p>
+                    <a href="#kontak"> Lihat Detail →</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-preview">
+                    <span>PROJECT 02</span>
+                </div>
+
+                <div class="project-info">
+                    <h3>Desain Aplikasi Mobile</h3>
+                    <p>Mobile App UI / UX Design</p>
+                    <a href="#kontak"> Lihat Detail →</a>
+                </div>
+            </article>
+            
         </div>
     </section>
 
-    <footer>
-        <p>Tertarik bekerja sama? Hubungi saya melalui:</p>
-        <a href="https://www.instagram.com/lan_wars53/" class="tombol">Instagram</a>
+    <!-- CONTACT SECTION -->
+    <section class="contact section" id="kontak">
+
+        <h2>Mari Mabar</h2>
+
+        <p>
+            bisa hubungi melalui instagram
+        </p>
+
+        <a href="https://www.tiktok.com/@lanwars53/"
+            target="_black"
+            rel="noopener noreferrer"
+            class="btn-primary">
+            Tiktok
+        </a>
+
+         <a href="https://wa.me/6285148209909"
+            targets="_black"
+            rel="noopener noreferrer"
+            class="btn-primary">
+            WhatsApp
+        </a>
+
+        <a href="https://www.instagram.com/lan_wars53/"
+            target="_black"
+            rel="noopener noreferrer"
+            class="btn-primary">
+            Instagram
+        </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            © 2018 Manwar.
+            Dibuat dengan HTML, CSS, diketik sendiri dan bantuan dari internet/ai.
+        </p>
     </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
 </body>
 </html>
