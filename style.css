@@ -656,3 +656,61 @@ p {
 .contact h2 {
     color: #ffffff;
 }
+
+/* Pengaturan Dasar agar tidak melebar ke samping */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden: /* Mencegah layar geser ke kanan-kiri */
+}
+
+/* Aturan khusus layar HP (Lebar maksimal 768px) */
+@media screen and ( 
+    /*1. Rapikan Menu Navigasi Atas */
+    nav, header {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        padding: 12px 10px;
+    }
+
+    nav a, header a {
+        font-size: 13px; /* Perkecil ukuran huruf menu */
+    }
+
+    /* 2. Tengahkan Kartu Proyek & Penuhi Lebar Layar */
+    .project-container, .projects, .grid {
+        display: flex;
+        flex-direction: column;
+        align-item: center;
+        padding: 0 16px;
+        width: 100%;
+    }
+
+    .project-card, .card {
+        widdth: 100%;
+        max-width: 100%;
+        margin: 0 auto 20px auto;
+    }
+
+    /* 3. Sesuaikan Ukuran Teks Ajakan & Tombol Bot */
+    h1, h2 {
+        font-size: 22px;
+        text-align: center;
+        padding: 0 15px;
+    }
+
+    .btn-primary {
+        display: block;
+        width: fit-content;
+        margin: 15px auto;
+        padding: 12px 24px;
+        font-size: 10px;
+        text-align: center;
+    }
+)
