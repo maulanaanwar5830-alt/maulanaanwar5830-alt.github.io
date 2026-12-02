@@ -714,3 +714,45 @@ body {
         text-align: center;
     }
 )
+
+/* Aturan khusus layar HP */
+@media screen and (max-width: 768px) {
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    width: 100%;
+    position: relative;
+  }
+
+  /* Sembunyikan daftar menu horizontal yang bikin layar melebar */
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #0b1120; /* Sesuaikan dengan warna latar belakang web Anda */
+    padding: 20px;
+    text-align: center;
+    gap: 15px;
+    z-index: 999;
+  }
+
+  /* Munculkan menu ke bawah saat tombol garis tiga diklik */
+  .nav-menu.active {
+    display: flex;
+  }
+
+  /* Tampilkan tombol garis tiga (☰) di HP */
+  .menu-toggle {
+    display: block;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+  }
+}
