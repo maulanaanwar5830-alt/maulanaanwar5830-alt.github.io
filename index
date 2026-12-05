@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manwar | Portofolio</title>
+
+    <!-- Google Fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family-Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+     <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+</body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+       <a href="#beranda" class="logo">
+        MANWAR<span>.</span>
+       </a>
+
+    <div style="display: flex; align-items: center; gap: 25px;">
+       <ul class="nav-menu">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#keahlian">Keahlian</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle"
+            aria-label="Ganti tema">
+            ☀
+         </button>
+         <button class="menu-toggle" id="menuToggle"
+            aria-label="Buka menu">
+            ☰
+         </button>
+    </div>
+</nav>
+
+    <!-- HEROSECTION -->
+     <header class="hero" id="beranda">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                ● HEY THERE, WELCOME TO PORTOFOLIO MANWAR
+            </span>
+            <h1>
+               <span>Manwar</span>
+            </h1>
+
+            <h2>
+                Web Developer | Designer | Freelancer
+            </h2>
+
+            <p>
+                Menciptakan solusi digital yang menarik, kreatif, dan fungsional untuk masa depan yang lebih baik.
+            </p>
+
+            <div clas="hero-buttons">
+                <a href="#proyek" class="btn-promary">
+                    Lihat Proyek →
+                </a>
+            </div>
+        </div>
+
+        <div class ="hero-image">
+            <div class="image-glow"></div>
+            <img src="foto.jpg.png"
+            alt="Ilustrasi anime profile Manwar">
+        </div>
+     </header>
+
+    <!-- ABOUT SECTION -->
+    <section class="about section" id="tentang">
+        <div class="section-heading">
+            <span>INTRODUTION
+            <h2>Tentang saya</H2>
+        </div>
+
+        <div class="about-card">
+            <h3>Halo, saya Manwar!</h3>
+
+            <p>
+                Saya memiliki ketertarikan dalam dunia teknologi, pengembangan webiste, dan desain digital. Saya senang mempelajari hal baru dan mengembangkan kemampuan untuk menciptakan karya digital.
+            </p>
+        </div>
+    
+    </section>
+
+    <!-- SKILLS SECTION -->
+     <section class="skills section" id="keahlian">
+        <div class="section-heading">
+            <span>KEAHLIAN</span>
+            <h2>MY EXPERTISE</h2>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Struktur Website</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Website Styling</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Web Interaction</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>UI / UX</h3>
+                <p>Interface Design</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects section" id="proyek">
+        <div class="section-heading">
+            <span>MY WORK</span>
+            <h2>Karya & Proyek</h2>
+        </div>
+
+        <div class="projects-grid">
+
+            <article class="project-card">
+                <div class="project-preview">
+                    <span>PROJECT 01</span>
+                </div>
+
+                <div class="project-info">
+                    <h3>Website Portofolio</h3>
+                    <p>Website portofolio pribadi yang menampilkan karya dan proyek saya.</p>
+                    <a href="#kontak"> Lihat Detail →</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-preview">
+                    <span>PROJECT 02</span>
+                </div>
+
+                <div class="project-info">
+                    <h3>Desain Aplikasi Mobile</h3>
+                    <p>Mobile App UI / UX Design</p>
+                    <a href="#kontak"> Lihat Detail →</a>
+                </div>
+            </article>
+            
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section" id="kontak">
+
+        <h2>JANGAN LUPA FOLLOW AKUN LAINNYA😊</h2>
+
+        <p>
+           yang mau bot klik "WhatsApp"
+        </p>
+
+        <a href="https://www.tiktok.com/@lanwars53/"
+            target="_black"
+            rel="noopener noreferrer"
+            class="btn-primary">
+            Tiktok
+        </a>
+
+        <a href="https://www.instagram.com/lan_wars53/"
+            target="_black"
+            rel="noopener noreferrer"
+            class="btn-primary">
+            Instagram
+        </a>
+
+         <a href="whatsapp://send?phone=6285148209909&text=.menu"
+            targets="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary">
+            WhatsApp
+            BotWaRsyah
+        </a>
+
+         <a href="whatsapp://send?phone=6282341752809&text=.menu"
+            targets="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary">
+            WhatsApp
+            Botlanwars
+         </a>
+
+
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            © 2018 Manwar.
+            Dibuat dengan HTML, CSS, diketik sendiri dan bantuan dari internet/ai.
+        </p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+</body>
+</html>
