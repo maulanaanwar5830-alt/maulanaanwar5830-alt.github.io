@@ -6,8 +6,8 @@
     --bg-dark: #050b1a;
     --bg-card: #0d1930;
     --primary: #087bff;
-    --tect-white: #f4f7ff;
-    --tect-muted: #a8b7d3;
+    --text-white: #f4f7ff;
+    --text-muted: #a8b7d3;
     --border: rgba (56, 182, 255, 0.25);
 }
 
@@ -82,13 +82,13 @@ body {
     margin: 15px auto;
     padding: 15px 30px;
 
+    /* Mengatur kotak pembungkus utama (<nav>) */
     display: flex;
-    align-items: center;
-    justify-content: space-between;
+    align-items: center;        /* Menyelajarkan semua elemen secara vertikal di tengah */
+    justify-content: space-beteween;  /* Mengatur isi navbar berada di sebelah kanan */
 
     background: rgba(10, 22, 45, 0.75);
     backdrop-filter: blur(15px);
-
     border: 1px solid var(--border);
     border-radius: 15px;
 
@@ -98,10 +98,10 @@ body {
 }
 
 .logo {
-    margin-left: 5px;
     font-family: 'Space Grotesk', sans-serif;
     font-size: 23px;
     font-weight: 800;
+    color: #ffffff;
 }
 
 .logo span {
@@ -109,17 +109,15 @@ body {
 }
 
 .nav-menu {
-    display: none;
-    position: absolute;
-    top: 65px;
-    left: 0;
-    width: 100%;
+    display: flex;
     align-items: center;
     gap: 30px;
     list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
-.nav-menu a {
+.nav-menu li a {
     color: var(--text-muted);
     font-size: 14px;
     transition: 0.3s;
@@ -138,10 +136,11 @@ body {
     padding: 9px 13px;
     border-radius: 10px;
     font-size: 18px;
+    cursor: pointer;
 }
 
 .menu-toggle {
-    display: block;
+    display: none;
 }
 
 /* =================================
@@ -493,107 +492,61 @@ body {
 }
 
 /* =================================
-   RESPONSIVE DESIGN
+   RESPONSIVE DESIGN (REPONSIF HP)
 ================================= */
 
-@media (max-width: 900px) {
+@media (max-width: 768px) {
+    /* 1. Tampilkan tombol garis tiga di HP */
+    .menu-toggle {
+        display: block;
+    }
 
+    /* 2. Sembunyikan menu utama secara default di HP */
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        flext-direction: column;
+        padding: 20px;
+        gap: 15px;
+        background: #0d1930;
+        border: 1px solid var (--border);
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba (0,0,0,0.5);
+        z-index: 999;
+    }
+
+    /* active untuk script.js java */
+    .nav-menu.active {
+        display: flex !important;
+    }
+    
+    /* 3. Munculkan menu saat tombol garis tiga diklik (.active) */
+    .nav-menu.active {
+        display: flex;
+    }
+
+    /* 4. Pengaturan tata letak hero section dan grid di HP */
     .hero {
+        flex-direction: column;
+        text-align: center;
         gap: 20px;
+        margin-top: 50px;
     }
 
     .hero-image img {
+        max-width: 320px;
         height: 380px;
     }
 
     .skills-grid {
         grid-template-colums: repeat(2, 1fr);
     }
-}
-
-@media (max-width: 768px) {
-
-    .navbar {
-        width: 94%;
-        padding: 13px 18px;
-    }
-
-    .menu-toggle {
-        display: block;
-
-        position: absolute;
-        top: 65px;
-        left: 0;
-        
-        width: 100%;
-        padding: 20px;
-
-        flex-direction: column;
-        gap: 20px;
-
-        background: #0d1930;
-        border: 1px solid var(--border);
-        border-radius: 12px;
-    }
-
-    .nav-menu.active {
-        display: none;
-    }
-
-    .hero {
-        flex-direction: column;
-        text-align: center;
-        margin-top: 50px;
-    }
-
-    .hero-content {
-        order: 1;
-    }
-
-    .hero-image {
-        order: 2;
-    }
-
-    .hero p {
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .hero-image img {
-        max-width: 320px;
-        height: 350px;
-    }
 
     .project-grid {
-        grid-tamplate-colums; 1fr;
-    }
-}
-
-@media (max-widh: 480px) {
-    .section {
-        width: 92%;
-        margin: 70px auto;
-    }
-
-    .hero h1 {
-        font-size: 16px;
-    }
-
-    .skills-grid {
-        grid-template-columns: repeat (2, 1fr);
-        gap: 12px;
-    }
-
-    .skill-card {
-        padding: 18px 10px;
-    }
-
-    .about-card {
-        padding: 22px;
-    }
-
-    .contact h2 {
-        font-size: 25px;
+        grid-template-columns: 1fr;
     }
 }
 
@@ -671,101 +624,4 @@ body {
     margin: 0;
     padding: 0;
     overflow-x: hidden: /* Mencegah layar geser ke kanan-kiri */
-}
-
-/* Aturan khusus layar HP (Lebar maksimal 768px) */
-@media screen and (max-width: 768px) {
-
-    /*1. Rapikan Menu Navigasi Atas */
-    nav, header {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 10px;
-        padding: 12px 10px;
-    }
-
-    nav a, header a {
-        font-size: 13px; /* Perkecil ukuran huruf menu */
-    }
-
-    /* 2. Tengahkan Kartu Proyek & Penuhi Lebar Layar */
-    .project-container, .projects, .grid {
-        display: flex;
-        flex-direction: column;
-        align-item: center;
-        padding: 0 16px;
-        width: 100%;
-    }
-
-    .project-card, .card {
-        widdth: 100%;
-        max-width: 100%;
-        margin: 0 auto 20px auto;
-    }
-
-    /* 3. Sesuaikan Ukuran Teks Ajakan & Tombol Bot */
-    h1, h2 {
-        font-size: 22px;
-        text-align: center;
-        padding: 0 15px;
-    }
-
-    .btn-primary {
-        display: block;
-        width: fit-content;
-        margin: 15px auto;
-        padding: 12px 24px;
-        font-size: 10px;
-        text-align: center;
-    }
-)
-
-@media screen and (max-width: 768px) {
-
-    .navbar {
-        width: 94%;
-    }
-
-    .menu-toggle {
-        display: block;
-    }
-
-    .nav-menu {
-        display: none;
-        position: absolute;
-        top: 65px;
-        left: 0;
-        width: 100%;
-
-        flex-direction: column;
-        padding: 20px;
-        gap: 20px;
-
-        background: #0d1930;
-        border: 1px solid #087bff;
-        border-radius: 12px;
-    }
-
-    .nav-menu.active {
-        display: flex;
-    }
-
-    .hero {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .hero-image img {
-        max-width: 320px;
-        height: 350px;
-    }
-
-    .skills-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .project-grid {
-        grid-template-columns: 1fr;
-    }
 }
