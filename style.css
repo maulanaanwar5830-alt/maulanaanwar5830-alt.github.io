@@ -112,7 +112,7 @@ body {
     display: none;
     position: absolute;
     top: 65px;
-    left: 5;
+    left: 0;
     width: 100%;
     align-items: center;
     gap: 30px;
