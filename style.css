@@ -98,6 +98,7 @@ body {
 }
 
 .logo {
+    margin-left: 5px;
     font-family: 'Space Grotesk', sans-serif;
     font-size: 23px;
     font-weight: 800;
@@ -111,7 +112,7 @@ body {
     display: none;
     position: absolute;
     top: 65px;
-    left: 0;
+    left: 5;
     width: 100%;
     align-items: center;
     gap: 30px;
