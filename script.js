@@ -31,3 +31,18 @@ if (menuToggle && navMenu) {
         });
     });
 }
+
+const themeToggle = document.getElementById('themeToggle');
+const body = document.body;
+
+themeToggle.addEventListener('click', () => {
+    // Menambah atau menghapus class 'light-mode' pada <body>
+    body.classList.toggle('light-mode');
+
+    // Mengganti ikon matahari (☀) menjadi bulan (☾) dan sebaliknya
+    if (body.classList.contains('light-mode')) {
+        themeToggle.textContent = '☾';
+    } else {
+        themeToggle.textContent = '☀';
+    }
+});
