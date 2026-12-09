@@ -43,7 +43,7 @@ a {
 }
 
 button {
-    font-famiily: inherit;
+    font-family: inherit;
     cursor: pointer;
 }
 
@@ -78,14 +78,14 @@ body {
 
 .navbar {
     width: 90%;
-    max-widdth: 1350px;
+    max-width: 1350px;
     margin: 15px auto;
     padding: 15px 30px;
 
     /* Mengatur kotak pembungkus utama (<nav>) */
     display: flex;
-    align-items: center;        /* Menyelajarkan semua elemen secara vertikal di tengah */
-    justify-content: space-beteween;  /* Mengatur isi navbar berada di sebelah kanan */
+    align-items: center;              /* Menyelajarkan semua elemen secara vertikal di tengah */
+    justify-content: space-between;  /* Mengatur isi navbar berada di sebelah kanan */
 
     background: rgba(10, 22, 45, 0.75);
     backdrop-filter: blur(15px);
@@ -113,7 +113,7 @@ body {
     align-items: center;
     gap: 30px;
     list-style: none;
-    margin: 0;
+    margin: 0 30px 0 auto;
     padding: 0;
 }
 
@@ -155,24 +155,24 @@ body {
 
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: space-betwen;
     gap: 40px;
 
     position: relative;
 }
 
 .hero-content {
-    filex: 1;
+    flex: 1;
     z-index: 2;
 }
 
 .hero-label {
-    display: inline-bloxk;
+    display: inline-block;
     padding: 8px 16px;
     margin-bottom: 20px;
 
     background: rgba (0, 123, 255, 0.12);
-    border: 1px soid var(--border);
+    border: 1px solid var(--border);
     border-radius: 13px;
 }
 
@@ -192,7 +192,7 @@ body {
 
     -webkit-background-clip: text;
     background-clip: text;
-    color: transparant;
+    color: transparent;
 }
 
 .hero h2 {
@@ -223,7 +223,7 @@ body {
     transition: 0.3s;
 }
 
-.btn.primary {
+.btn.outline {
     background: linear-gradient(
         90deg,
         #087bff,
@@ -234,7 +234,7 @@ body {
     box-shadow: 0 0 20px rgba(8, 123, 255, 0.3);
 }
 
-.btn-outline {
+.btn-primary {
     border: 1px solid var(--secondary);
     color: white;
 }
@@ -272,7 +272,7 @@ body {
         0 0 25px rgba(0, 123, 255, 0.45)
     );
 
-    animation: flowating 4s ease-in-out infinite;
+    animation: floating 4s ease-in-out infinite;
 }
 
 .image.glow {
@@ -315,7 +315,7 @@ body {
 .section-heading h2 {
     font-family: 'Space Grotesk', sans-serif;
     font-size: 32px;
-    margin-t0p: 5px;
+    margin-top: 5px;
 }
 
 /* ABOUT */
@@ -347,13 +347,13 @@ body {
 
 .skills-grid {
     display: grid;
-    grid-template-colums: repeat(4,1fr);
+    grid-template-columns: repeat(4,1fr);
     gap: 20px;
 }
 
 .skill-card {
     padding: 25px;
-    text-aligh: center;
+    text-align: center;
 
     background: var(--bg-card);
     border: 1px solid var(--border);
@@ -361,7 +361,7 @@ body {
     transition: 0.3s;
 }
 
-.skill-crd:hover {
+.skill-card:hover {
     transform: translateY(-7px);
     border-color: var(--secondary);
     box-shadow: 0 0 20px rgba (8,123, 255, 0.2);
@@ -383,7 +383,7 @@ body {
 
 .project-grid {
     display: grid;
-    grid-tamplate-colums: repeat(2, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 25px;
 }
 
@@ -410,7 +410,7 @@ body {
 
     display: flex;
     justify-content: center;
-    aligh-timens: center;
+    align-items: center;
 
     background:
         radial-gradient(
@@ -508,7 +508,7 @@ body {
         top: 75px;
         left: 0;
         width: 100%;
-        flext-direction: column;
+        flex-direction: column;
         padding: 20px;
         gap: 15px;
         background: #0d1930;
@@ -542,7 +542,7 @@ body {
     }
 
     .skills-grid {
-        grid-template-colums: repeat(2, 1fr);
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .project-grid {
@@ -616,12 +616,12 @@ p {
 }
 
 /* Pengaturan Dasar agar tidak melebar ke samping */
-* {
+☀ {
     box-sizing: border-box;
 }
 
 body {
     margin: 0;
     padding: 0;
-    overflow-x: hidden: /* Mencegah layar geser ke kanan-kiri */
+    overflow-x: hidden; /* Mencegah layar geser ke kanan-kiri */
 }
