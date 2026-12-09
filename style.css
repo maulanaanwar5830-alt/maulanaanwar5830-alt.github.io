@@ -702,3 +702,28 @@ body.light-mode .contact {
     background: #ffffff;
     color: #0d1930;
 }
+
+/* 1. Membuat link kontak berurut ke bawah dan mengatur ukurannya */
+.contact a {
+    display: block; /* Membuat setiap link turun ke baris baru (seperti di-enter) */
+    width: fit-content; /* Agar area klik pas seukuran teksnya */
+    margin: 12px auto; /* Memberi jarak atas-bawah dan menengahkan teks */
+    font-size: 18px; /* Ubah angka ini jika ingin lebih besar atau lebih kecil */
+    font-weight: 600;
+    color: #f4f7ff; /* Warna putih saat tema gelap */
+    transition: 0.3s;
+}
+
+.contact a:hover {
+    color: var(--primary); /* Berubah biru saat disentuh kursor */
+    transform: translateY(-2px);
+}
+
+/* 2. Mengubah warna link kontak menjadi gelap saat Light Mode (Tema Terang) */
+body.light-mode .contact a {
+    color: #0d1930; /* Warna biru tua/gelap agar kontras di latar putih */
+}
+
+body.light-mode .contact a:hover {
+    color: var(--primary);
+}
