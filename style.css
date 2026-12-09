@@ -770,16 +770,15 @@ body.light-mode .navbar {
 }
 
 body.light-mode .logo,
-body.light-mode h1, 
-body.light-mode h2, 
+body.light-mode h2,
 body.light-mode h3,
 body.light-mode h4,
-body,light-mode div,
 body.light-mode .theme-toggle,
 body.light-mode .menu-toggle {
     color: #0d1930;
 }
 
+body.light-mode div,
 body.light-mode .nav-menu a,
 body.light-mode p,
 body.light-mode .footer {
@@ -789,7 +788,7 @@ body.light-mode .footer {
 body.light-mode .about-card,
 body.light-mode .skill-card,
 body.light-mode .project-card,
-body.light-mode .contact {
+body.light-mode .conta  ct {
     background: #ffffff;
     color: #0d1930;
 }
