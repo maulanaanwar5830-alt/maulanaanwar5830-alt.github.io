@@ -666,3 +666,39 @@ body {
     padding: 0;
     overflow-x: hidden; /* Mencegah layar geser ke kanan-kiri */
 }
+
+/* =================================
+   LIGHT MODE (TARUH DI PALING BAWAH CSS)
+================================= */
+body.light-mode {
+    background-color: #f4f7ff !important;
+    background-image: none !important;
+    color: #0d1930 !important;
+}
+
+body.light-mode .navbar {
+    background: rgba(255, 255, 255, 0.85);
+}
+
+body.light-mode .logo,
+body.light-mode h1, 
+body.light-mode h2, 
+body.light-mode h3,
+body.light-mode .theme-toggle,
+body.light-mode .menu-toggle {
+    color: #0d1930;
+}
+
+body.light-mode .nav-menu a,
+body.light-mode p,
+body.light-mode .footer {
+    color: #334155;
+}
+
+body.light-mode .about-card,
+body.light-mode .skill-card,
+body.light-mode .project-card,
+body.light-mode .contact {
+    background: #ffffff;
+    color: #0d1930;
+}
