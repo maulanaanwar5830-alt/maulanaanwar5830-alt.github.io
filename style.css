@@ -110,7 +110,7 @@ body {
     overflow: hidden; /* Penting agar kilauan cahaya tidak keluar dari kotak */
 }
 
-/* 3. Animasi Kilauan Cahaya Melintas */
+/* 3. Animasi Kilauan Cahaya Melintas (Glossy Shine) */
 .navbar::before {
     content: "";
     position: absolute;
@@ -322,7 +322,7 @@ body {
     height: 320px;
 
     background: #087bff;
-    filter: blur(130px);
+    filter: blur(160px);
     opacity: 0.35;
 
     border-radius: 50%;
@@ -668,7 +668,7 @@ body {
 }
 
 /* =================================
-   LIGHT MODE (TARUH DI PALING BAWAH CSS)
+   LIGHT MODE
 ================================= */
 body.light-mode {
     background-color: #f4f7ff !important;
