@@ -6,9 +6,10 @@
     --bg-dark: #050b1a;
     --bg-card: #0d1930;
     --primary: #087bff;
+    --secondary: #65d4ff;
     --text-white: #f4f7ff;
     --text-muted: #a8b7d3;
-    --border: rgba (56, 182, 255, 0.25);
+    --border: rgba(56, 182, 255, 0.25);
 }
 
 *{
@@ -35,6 +36,7 @@ body {
             transparent 30%
         ),
         #050b1a;
+    transition: background-color 0.4s ease, color 0.4s ease;
 }
 
 a {
@@ -53,23 +55,10 @@ button {
     margin: 100px auto;
 }
 
-/* =================================
-   2. BACKGROUND
-================================= */
-
-body {
-    background:
-    radial-gradient(
-        circle at 80% 15%,
-        rgba(0, 90, 255, 0.16),
-        transparent 30%
-    ),
-    radial-gradient(
-        circle at 10% 55%
-        rgba(0, 140, 255, 0.10),
-        transparent 30%
-    ),
-    #050b1a;
+/* Jarak scroll agar section tidak ketutup navbar sticky */
+section[id],
+header[id] {
+    scroll-margin-top: 110px;
 }
 
 /* =================================
@@ -111,7 +100,6 @@ body {
 }
 
 /* 3. Animasi Kilauan Cahaya Melintas (Glossy Shine) */
-/* Perbaikan kilauan agar tidak memicu layar melebar ke samping */
 .navbar::before {
     content: "";
     position: absolute;
@@ -184,6 +172,13 @@ body {
     border-radius: 10px;
     font-size: 18px;
     cursor: pointer;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.theme-toggle:hover,
+.menu-toggle:hover {
+    border-color: var(--secondary);
+    transform: translateY(-2px);
 }
 
 .menu-toggle {
@@ -202,7 +197,7 @@ body {
 
     display: flex;
     align-items: center;
-    justify-content: space-betwen;
+    justify-content: space-between;
     gap: 40px;
 
     position: relative;
@@ -218,9 +213,35 @@ body {
     padding: 8px 16px;
     margin-bottom: 20px;
 
-    background: rgba (0, 123, 255, 0.12);
+    background: rgba(0, 123, 255, 0.12);
     border: 1px solid var(--border);
     border-radius: 13px;
+}
+
+.hero-clock {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 20px;
+    margin-left: 6px;
+
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-muted);
+    letter-spacing: 1px;
+    white-space: nowrap;
+
+    padding: 8px 16px;
+    background: rgba(0, 123, 255, 0.12);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+}
+
+.hero-clock::before {
+    content: "🕐";
+    font-size: 13px;
+    line-height: 1;
 }
 
 .hero h1 {
@@ -262,7 +283,7 @@ body {
 
 .btn-primary,
 .btn-outline {
-    display: inline-bloxk;
+    display: inline-block;
     padding: 12px 25px;
     border-radius: 30px;
     font-size: 17px;
@@ -270,7 +291,7 @@ body {
     transition: 0.3s;
 }
 
-.btn.outline {
+.btn-outline {
     background: linear-gradient(
         90deg,
         #087bff,
@@ -284,6 +305,16 @@ body {
 .btn-primary {
     border: 1px solid var(--secondary);
     color: white;
+}
+
+body.light-mode .btn-primary {
+    color: #0d1930;
+    border-color: var(--primary);
+}
+
+.btn-primary:hover {
+    background: rgba(8, 123, 255, 0.15);
+    transform: translateY(-2px);
 }
 
 .btn-outline:hover {
@@ -306,10 +337,9 @@ body {
 .hero-image img {
     width: 100%;
     max-width: 420px;
-    height: 470px;
+    height: 480px;
 
     object-fit: contain;
-    height: 480px;
     object-position: center;
 
     position: relative;
@@ -322,7 +352,7 @@ body {
     animation: floating 4s ease-in-out infinite;
 }
 
-.image.glow {
+.image-glow {
     position: absolute;
     width: 320px;
     height: 320px;
@@ -371,7 +401,7 @@ body {
     background: linear-gradient(
         135deg,
         rgba(15, 35, 70, 0.9),
-        rgba(8,20,42,0.8),
+        rgba(8,20,42,0.8)
     );
 
     border: 1px solid var(--border);
@@ -388,6 +418,13 @@ body {
 
 .about-card p {
     color: var(--text-muted);
+}
+
+.about-card h4 {
+    margin-top: 16px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--secondary);
 }
 
 /* SKILLS */
@@ -411,7 +448,7 @@ body {
 .skill-card:hover {
     transform: translateY(-7px);
     border-color: var(--secondary);
-    box-shadow: 0 0 20px rgba (8,123, 255, 0.2);
+    box-shadow: 0 0 20px rgba(8,123,255, 0.2);
 }
 
 .skill-card h3 {
@@ -508,7 +545,7 @@ body {
 
     background:
         radial-gradient(
-            circle at top right
+            circle at top right,
             rgba(8,123,255,0.35),
             transparent 50%
         ),
@@ -519,7 +556,7 @@ body {
 }
 
 .contact h2 {
-    font-family: 'Space Grotesk', sans-sering;
+    font-family: 'Space Grotesk', sans-serif;
     font-size: 32px;
     margin-bottom: 15px;
 }
@@ -597,19 +634,10 @@ body {
         inset 0 1px 1px rgba(255, 255, 255, 0.25);
 
     z-index: 1000;
-    overflow: hidden;
+    overflow: visible;
     }
 
     /* 1. Tampilkan tombol garis tiga di HP */
-    .menu-toggle {
-        display: block;
-    }
-
-    /* 2. Sembunyikan menu utama secara default di HP */
-    .navbar {
-        overflow: visible;
-    }
-
     .menu-toggle {
         display: block;
     }
@@ -686,7 +714,7 @@ body {
 /* Warna dasar seluruh halaman */
 body {
     margin: 0;
-    padding: 120px 0 0 0; /* Memberi ruang cukup di atas agar teks tidak tertutup navbar */
+    padding: 20px 0 0 0; /* Navbar bersifat sticky, jadi sudah otomatis makan tempat sendiri di alur dokumen */
     overflow-x: clip;
 }
 
@@ -745,17 +773,6 @@ p {
     color: #ffffff;
 }
 
-/* Pengaturan Dasar agar tidak melebar ke samping */
-☀ {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    padding: 0;
-    overflow-x: hidden; /* Mencegah layar geser ke kanan-kiri */
-}
-
 /* =================================
    LIGHT MODE
 ================================= */
@@ -770,6 +787,7 @@ body.light-mode .navbar {
 }
 
 body.light-mode .logo,
+body.light-mode h1,
 body.light-mode h2,
 body.light-mode h3,
 body.light-mode h4,
@@ -785,10 +803,15 @@ body.light-mode .footer {
     color: #334155;
 }
 
+body.light-mode .nav-clock {
+    color: #334155;
+    border-color: rgba(8, 123, 255, 0.25);
+}
+
 body.light-mode .about-card,
 body.light-mode .skill-card,
 body.light-mode .project-card,
-body.light-mode .conta  ct {
+body.light-mode .contact {
     background: #ffffff;
     color: #0d1930;
 }
